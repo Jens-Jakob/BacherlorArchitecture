@@ -1,0 +1,4 @@
+torch
+timm==1.0.29
+onnx
+onnxruntime==1.29.0
